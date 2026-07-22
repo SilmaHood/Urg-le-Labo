@@ -1,0 +1,6 @@
+{
+  "name": "Urgèle Labo",
+  "description": "Application biomédicale de gestion d'examens, d'analyses en temps réel, de calcul de ristournes et de recommandations thérapeutiques personnalisées.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
